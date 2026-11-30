@@ -1,9 +1,5 @@
 """MeLA-KaNet: Metric Learning Aware KAN-based Net for Efficient
 Hyperspectral Change Detection.
-
-Run: python mela_kanet.py --data-dir /path/to/USA --device cuda
-Edit CONFIG below to change dataset filenames, MATLAB keys or training settings.
-The segmentation backbone is inspired by U-KAN (Li et al., AAAI 2025).
 """
 
 import argparse
