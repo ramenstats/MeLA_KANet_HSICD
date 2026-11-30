@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript if you use this software."
+title: "MeLA-KaNet: Metric Learning Aware KAN-based Net for Efficient Hyperspectral Change Detection"
+type: software
+authors:
+  - family-names: Ghosh
+    given-names: Ramen
+  - family-names: Das
+    given-names: Samiran
