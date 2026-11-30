@@ -2,7 +2,7 @@
 
 Metric Learning Aware KAN-based Net for Efficient Hyperspectral Change Detection.
 
-This repository contains the PyTorch implementation of CADML, SSFE and CoK-SegNet in a single script, `mela_kanet.py`. The segmentation backbone is inspired by U-KAN (Li et al., AAAI 2025).
+This repository contains the PyTorch implementation of CADML, SSFE and CoK-SegNet in a single script, `mela_kanet.py`. 
 
 ## Installation
 
